@@ -6,6 +6,17 @@
 
 ---
 
+[Portfolio](https://jayptl.me) · [Selected work](https://jayptl.me/projects) · [LinkedIn](https://www.linkedin.com/in/jayptl-rq) · [Contact](mailto:hello@jayptl.me)
+
+## Selected work
+
+| Project | Focus |
+|---|---|
+| [Aviz Health](https://jayptl.me/projects/aviz-health) | Mobile healthcare applications and administration |
+| [Swalook CRM](https://jayptl.me/projects/swalook) | Full-stack business software |
+| [Vini & Tini](https://jayptl.me/projects/vini-tini) | Small language model research |
+| [Handcium](https://github.com/jayptl-me/handcium) | Browser automation and agent tooling |
+
 ## Overview
 
 I'm a full-stack engineer from Anand, Gujarat, shipping across TypeScript, Dart/Flutter, Python, and Solidity — mobile apps on Google Play, Next.js and Bun + Hono platforms, and self-hosted infrastructure I run like a homelab aquarium. Through my studio **AnnnDromeda**, I craft experiences that push boundaries and solve real problems.
@@ -148,7 +159,7 @@ Open to **full-time roles**, **contract builds**, and **forward deployed enginee
 
 ### **Contact**
 
-Ready to build something amazing together? [Book 15 minutes](https://jayptl.me/book), or just say hi.
+Ready to build something amazing together? [Visit the booking page](https://jayptl.me/book), or email me directly.
 
 [**LinkedIn**](https://www.linkedin.com/in/jayptl-rq) | [**Portfolio**](https://jayptl.me) | [**Email**](mailto:hello@jayptl.me)
 
