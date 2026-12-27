@@ -1,16 +1,16 @@
 # Jay Patel
 
-## Software Engineer: Full-Stack, Mobile & Applied AI
+## Product Engineer: Full-Stack, Mobile & Applied AI
 
-> 31 shipped projects, three apps on Google Play, and small language models trained from scratch.
+> Three apps on Google Play, a web console, and one backend. I trained two small language models from scratch and retired both first versions.
 
 ---
 
 ## Overview
 
-I'm a full-stack engineer from Anand, Gujarat, shipping across TypeScript, Dart/Flutter, Python, and Solidity — mobile apps on Google Play, Next.js and Bun + Hono platforms, and self-hosted infrastructure I run like a homelab aquarium. Through my studio **AnnnDromeda**, I craft experiences that push boundaries and solve real problems.
+I'm a product engineer from Anand, Gujarat, shipping across TypeScript, Dart/Flutter, Python, and Solidity — mobile apps on Google Play, Next.js and Bun + Hono platforms, and self-hosted infrastructure I run like a homelab aquarium.
 
-**Current Focus:** small language models (Vini & Tini), self-hosted AI/agent infrastructure, and shipping client systems end to end.
+**Currently:** I work on healthcare software, tools for developers, and software for hostel operators.
 
 ---
 
@@ -70,46 +70,38 @@ Git • Bun • Turborepo • Docker • Figma • VS Code
 | **AWS Certified Cloud Practitioner** | - |
 | **Meta Certified Front-End Developer** | - |
 | **DataCamp SQL Associate** (Mar 2025) | - |
-| **Hackathon Winner** (CHARUSAT-Odoo 2025) | 1st Place, FinTech track - Ai-Vestor (650+ applicants, 75 teams) |
+| **Hackathon Winner** (CHARUSAT-Odoo 2025) | 1st Place, FinTech track - Ai-Vestor |
 | **Technical Leadership Award** (Apr 2025) | Excellence in technical communication and agile coordination |
 
 ---
 
-## Live in Production
+## Selected Work and Research
 
-- [Aviz Health](https://jayptl.me/projects/aviz-health) - healthcare ecosystem: three Flutter apps + Next.js admin + Bun + Hono API, live on Google Play
-- [Swalook CRM](https://jayptl.me/projects/swalook) - salon-management SaaS, Next.js 16 Turborepo, 35+ OpenAPI-documented endpoints
-- [Vini & Tini](https://jayptl.me/projects/vini-tini) - small language models trained from scratch; Vini's model card is on [Hugging Face](https://huggingface.co/jayptl-rq)
-- [jayptl.me](https://jayptl.me) - hand-written HTML/CSS/JS portfolio, zero frameworks
+- [Aviz Health](https://jayptl.me/projects/aviz-health) · Dec 2025 to present · Three Flutter apps on Google Play and a Next.js web console, all on one Bun + Hono API.
+- [Swalook CRM](https://jayptl.me/projects/swalook) · Jan to Jul 2026 · I rebuilt the salon management platform in Next.js and documented its API with OpenAPI.
+- [Genuinest](https://jayptl.me/projects/genuinest) · Jan to Jun 2026 · As Founding Engineer (Contract), I built the Flutter app and API and led the move to self-hosted infrastructure.
+- [Vini & Tini](https://jayptl.me/projects/vini-tini) · I trained two small language models from scratch. The first versions are retired. Tini’s weights are private. Vini’s model card is on [Hugging Face](https://huggingface.co/jayptl-rq).
+- [jayptl.me](https://jayptl.me) · Handwritten HTML/CSS/JS portfolio, zero frameworks
 
 ---
 
-## Current Projects
+## Resquest
 
-### **Project OPSC**
+<sub>by Jay Patel</sub>
 
-```text
-Status: In Development
-Details: Coming Soon
-```
+### **[WhyKnot](https://www.whyknot.live/)**
 
-### **AnnnDromeda Insights Newsletter**
+A place to find websites, follow launches, and meet the people who built them.
 
-Deep dives into Web3, cryptocurrency, and emerging technologies
+### **Tenet**
 
-```text
-Status: Launching Soon
-```
+I’m building Tenet for hostel operators who need to manage rooms, residents, invoices, and payments.
 
 ---
 
 ## Community & Collaboration
 
-### **Discord Community** (Private Access)
-
-Exclusive space for forward-thinking developers and innovators
-
-### **Active Platforms**
+### **Find me online**
 
 - [**LinkedIn**](https://www.linkedin.com/in/jayptl-rq) - Professional network
 - [**Hugging Face**](https://huggingface.co/jayptl-rq) - Models and datasets
@@ -144,7 +136,7 @@ Build → Test → Learn → Iterate → Ship
 
 ## Let's Connect
 
-Open to **full-time roles**, **contract builds**, and **forward deployed engineering** - a product taken from empty repo to shipped, or a rescue of one that stalled.
+**Remote only.** Open to **full-time roles**, **contract builds**, and **forward-deployed engineering** - a product taken from empty repo to shipped, or a rescue of one that stalled.
 
 ### **Contact**
 
